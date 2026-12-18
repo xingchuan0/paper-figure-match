@@ -1,6 +1,6 @@
 # Paper Figure Match
 
-[简体中文](README.zh-CN.md) · [English](README.md) · [MIT](LICENSE)
+[简体中文](README.zh-CN.md) · [Download the skill](https://github.com/xingchuan0/paper-figure-match/releases/latest/download/paper-figure-match.zip) · [MIT](LICENSE)
 
 A bilingual Codex skill for drawing research figures with side-by-side reference checks. 论文配图并排对照与迭代。
 
@@ -18,7 +18,7 @@ Paste this into a Codex chat that has the skill installer.
 $skill-installer Install paper-figure-match from https://github.com/xingchuan0/paper-figure-match/tree/main/skills/paper-figure-match
 ```
 
-For a manual install, download the [repository ZIP](https://github.com/xingchuan0/paper-figure-match/archive/refs/heads/main.zip) and extract it. Copy **only** the [skills/paper-figure-match](skills/paper-figure-match) folder into one of the following locations.
+For a manual install, extract the [skill ZIP](https://github.com/xingchuan0/paper-figure-match/releases/latest/download/paper-figure-match.zip). Copy the extracted `paper-figure-match` folder into **one** skills directory. Check that `SKILL.md` is directly inside that folder.
 
 | Scope | Final file |
 | --- | --- |
@@ -40,7 +40,7 @@ and my draft on the right. Inspect that comparison, revise the source,
 and show me the final comparison beside links to the clean PPTX and PDF.
 ```
 
-You can also try the [sample task](examples/task.md) without a private paper. Work from a clone of this repository and use the prompt below.
+You can also try the [sample task](examples/task.md) without a private paper. The examples come with the [full repository ZIP](https://github.com/xingchuan0/paper-figure-match/archive/refs/heads/main.zip). Open its extracted root directory in Codex and use the prompt below.
 
 ```text
 $paper-figure-match Use examples/reference.pdf for style. Redraw

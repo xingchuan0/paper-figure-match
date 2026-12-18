@@ -1,6 +1,6 @@
 # Paper Figure Match · 论文配图并排对照
 
-[简体中文](README.zh-CN.md) · [English](README.md) · [MIT 许可](LICENSE)
+[English](README.md) · [下载技能安装包](https://github.com/xingchuan0/paper-figure-match/releases/latest/download/paper-figure-match.zip) · [MIT 许可](LICENSE)
 
 这是一个给 Codex 用的科研绘图技能。把你喜欢的论文图放在**左边**，把自己的草稿按相同宽度排在**右边**。先找出最明显的差异，改完源文件后再与同一张原图比较，直到风格和可读性都合适。
 
@@ -16,7 +16,7 @@
 $skill-installer 请从 https://github.com/xingchuan0/paper-figure-match/tree/main/skills/paper-figure-match 安装 paper-figure-match。
 ```
 
-也可以[下载仓库压缩包](https://github.com/xingchuan0/paper-figure-match/archive/refs/heads/main.zip)，解压后**只复制 [skills/paper-figure-match](skills/paper-figure-match) 文件夹**。根据使用范围任选一处，安装后检查文件位置。
+也可以[下载技能安装包](https://github.com/xingchuan0/paper-figure-match/releases/latest/download/paper-figure-match.zip)，解压后把 `paper-figure-match` 文件夹复制到一处技能目录。确认该文件夹里直接包含 `SKILL.md`，避免多套一层同名目录。
 
 | 使用范围 | 最终文件路径 |
 | --- | --- |
@@ -37,7 +37,7 @@ $paper-figure-match 参考 reference.pdf 第 4 页的图 2，按 methods.md
 再把最终对照图直接展示出来。另存不含参考图的 PPTX 和矢量 PDF。
 ```
 
-想先试一次，可以下载本仓库并在仓库目录里打开 Codex，使用[自带示例](examples/task.md)。
+想先试一次，可以[下载包含示例的完整仓库](https://github.com/xingchuan0/paper-figure-match/archive/refs/heads/main.zip)，解压后在仓库根目录打开 Codex，使用[自带示例](examples/task.md)。
 
 ```text
 $paper-figure-match 以 examples/reference.pdf 为视觉参考，按
