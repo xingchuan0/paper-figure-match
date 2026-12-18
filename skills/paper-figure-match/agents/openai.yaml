@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Figure Match"
+  short_description: "Match research diagrams by comparing them side by side"
+  default_prompt: "Use $paper-figure-match to draw my research workflow, compare it beside my reference at equal width, then refine and export the editable figure separately."
